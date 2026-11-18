@@ -19,9 +19,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b1cb207b8624703baa0247f2b08c3f522ab4d0db
+source-git-commit: b1085e3d143bbfbf221c0a8269746be7a153a4d0
 workflow-type: tm+mt
-source-wordcount: '207'
+source-wordcount: '223'
 ht-degree: 0%
 ---
 # 技術的な設定とオプション機能
@@ -41,7 +41,7 @@ Adobe Adobe Brand Conciergeに対応したweb サイトを構築し、訪問者�
 * 担当者の空き状況、訪問者のトリガー、ミーティング予約のフォールバックを利用したライブチャットの実現
 * 管理者アクセス権と機能フラグを使用して、Marketo Engageを接続してリードとアクティビティを受け取る
 
->[!VIDEO](https://video.tv.adobe.com/v/3504076/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504075/?learn=on)
 
 ## 関連チュートリアル
 
@@ -50,6 +50,6 @@ Adobe Adobe Brand Conciergeに対応したweb サイトを構築し、訪問者�
 * [コンテンツと訪問者のジャーニーの準備](content-and-journey.md)
 * [品質の測定とガードレールの設定](measuring-quality-and-setting-guardrails.md)
 * [公開前のチェックリストとロールアウトプラン](your-pre-go-live-checklist-and-rollout-plan.md)
-* [Brand Concierge go-live checklist playlist](https://experienceleague.adobe.com/ja/playlists/brand-concierge-go-live-checklist)
+* [Brand Concierge go-live checklist playlist](https://experienceleague.adobe.com/en/playlists/brand-concierge-go-live-checklist)
 
-ドキュメントについては、[Brand Concierge ヘルプ &#x200B;](../documentation/overview.md)を参照してください。
+ドキュメントについては、[公開チェックリスト ](../documentation/go-live-checklist/go-live-checklist.md)および[Brand Concierge ヘルプ ](../documentation/overview.md)を参照してください。

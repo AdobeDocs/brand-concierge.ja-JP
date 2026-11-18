@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b1cb207b8624703baa0247f2b08c3f522ab4d0db
+source-git-commit: b1085e3d143bbfbf221c0a8269746be7a153a4d0
 workflow-type: tm+mt
-source-wordcount: '213'
+source-wordcount: '218'
 ht-degree: 0%
 ---
 
@@ -41,7 +41,7 @@ Adobe Brand Conciergeを導入する前に、データへの適切な回答を�
 * 範囲外の例が重要な理由と、コンシェルジュがそれを辞退する方法
 * AIが生成したゴールデンセットの第一稿を使用して
 
->[!VIDEO](https://video.tv.adobe.com/v/3503943/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3503942/?learn=on)
 
 ## 関連チュートリアル
 
@@ -50,6 +50,6 @@ Adobe Brand Conciergeを導入する前に、データへの適切な回答を�
 * [コンテンツと訪問者のジャーニーの準備](content-and-journey.md)
 * [技術的な設定とオプション機能](technical-setup-and-optional-features.md)
 * [公開前のチェックリストとロールアウトプラン](your-pre-go-live-checklist-and-rollout-plan.md)
-* [Brand Concierge go-live checklist playlist](https://experienceleague.adobe.com/ja/playlists/brand-concierge-go-live-checklist)
+* [Brand Concierge go-live checklist playlist](https://experienceleague.adobe.com/en/playlists/brand-concierge-go-live-checklist)
 
-ドキュメントについては、[Brand Concierge ヘルプ &#x200B;](../documentation/overview.md)を参照してください。
+ドキュメントについては、[公開チェックリスト ](../documentation/go-live-checklist/go-live-checklist.md)および[Brand Concierge ヘルプ ](../documentation/overview.md)を参照してください。
