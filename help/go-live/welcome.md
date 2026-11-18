@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b1cb207b8624703baa0247f2b08c3f522ab4d0db
+source-git-commit: b1085e3d143bbfbf221c0a8269746be7a153a4d0
 workflow-type: tm+mt
-source-wordcount: '197'
+source-wordcount: '202'
 ht-degree: 0%
 ---
 
@@ -50,4 +50,4 @@ AIを活用したアシスタントであるAdobe Brand Conciergeをweb サイ�
 * [公開前のチェックリストとロールアウトプラン](your-pre-go-live-checklist-and-rollout-plan.md)
 * [Brand Concierge go-live checklist playlist](https://experienceleague.adobe.com/ja/playlists/brand-concierge-go-live-checklist)
 
-ドキュメントについては、[Brand Concierge ヘルプ &#x200B;](../documentation/overview.md)を参照してください。
+ドキュメントについては、[公開チェックリスト &#x200B;](../documentation/go-live-checklist/go-live-checklist.md)および[Brand Concierge ヘルプ &#x200B;](../documentation/overview.md)を参照してください。

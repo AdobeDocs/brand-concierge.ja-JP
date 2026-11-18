@@ -7,6 +7,7 @@ level: Beginner
 doc-type: Tutorial
 duration: 131
 last-substantial-update: 2026-08-07T00:00:00.000Z
+nudge-edit: 2026-11-18
 jira: KT-22187
 product_v2:
   - id: b6ee73fe-bdc6-47d9-99a2-80194514dd40
@@ -17,9 +18,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b1cb207b8624703baa0247f2b08c3f522ab4d0db
+source-git-commit: aa0cca6dac2bac5ddf75f72341b76aa0c02ad5f0
 workflow-type: tm+mt
-source-wordcount: '180'
+source-wordcount: '185'
 ht-degree: 0%
 ---
 
@@ -50,4 +51,4 @@ ht-degree: 0%
 * [公開前のチェックリストとロールアウトプラン](your-pre-go-live-checklist-and-rollout-plan.md)
 * [Brand Concierge go-live checklist playlist](https://experienceleague.adobe.com/ja/playlists/brand-concierge-go-live-checklist)
 
-ドキュメントについては、[Brand Concierge ヘルプ &#x200B;](../documentation/overview.md)を参照してください。
+ドキュメントについては、[公開チェックリスト &#x200B;](../documentation/go-live-checklist/go-live-checklist.md)および[Brand Concierge ヘルプ &#x200B;](../documentation/overview.md)を参照してください。
