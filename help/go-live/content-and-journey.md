@@ -53,4 +53,4 @@ Adobe Brand Conciergeでは、利用者が提供するコンテンツだけで�
 
 ## ドキュメント
 
-ドキュメントについては、[公開チェックリスト ](../documentation/go-live-checklist/go-live-checklist.md)および[Brand Concierge ヘルプ ](../documentation/overview.md)を参照してください。
+ドキュメントについては、[公開チェックリスト &#x200B;](../documentation/go-live-checklist/go-live-checklist.md)および[Brand Concierge ヘルプ &#x200B;](../documentation/overview.md)を参照してください。
